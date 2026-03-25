@@ -1,0 +1,1 @@
+DROP TABLE IF EXISTS `offgroup_bonuses`;
